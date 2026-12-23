@@ -1,0 +1,21 @@
+# Sanal ortam
+venv/
+.venv/
+
+# Veri dosyaları (README'de indirme bağlantısı verilecek)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
